@@ -5,6 +5,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="FSharp.Core" Version="4.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Content Include="Readme.md" />
     <Content Include="Release Notes.md" />
     <Compile Include="DictCache.fs" />
