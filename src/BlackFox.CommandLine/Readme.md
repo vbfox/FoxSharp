@@ -1,6 +1,6 @@
 # Command line
 
-![Command prompt Logo](https://raw.githubusercontent.com/vbfox/FoxSharp/master/src/BlackFox.CommandLine/Icon.png)
+![Command prompt Logo](https://raw.githubusercontent.com/vbfox/FoxSharp/main/src/BlackFox.CommandLine/Icon.png)
 
 [![Nuget Package](https://img.shields.io/nuget/v/BlackFox.CommandLine.svg)](https://www.nuget.org/packages/BlackFox.CommandLine)
 

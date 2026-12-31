@@ -1,6 +1,6 @@
 # FAKE BuildTask
 
-![Orange FAKE Logo](https://raw.githubusercontent.com/vbfox/FoxSharp/master/src/BlackFox.Fake.BuildTask/Icon.png)
+![Orange FAKE Logo](https://raw.githubusercontent.com/vbfox/FoxSharp/main/src/BlackFox.Fake.BuildTask/Icon.png)
 
 A strongly typed `Target` alternative for [FAKE](https://fake.build/)
 

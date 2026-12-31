@@ -1,6 +1,6 @@
 # Visual Studio 2017+ Locator
 
-![Logo '?VS'](https://raw.githubusercontent.com/vbfox/FoxSharp/master/src/BlackFox.VsWhere/Icon.png)
+![Logo '?VS'](https://raw.githubusercontent.com/vbfox/FoxSharp/main/src/BlackFox.VsWhere/Icon.png)
 
 [![Nuget Package](https://img.shields.io/nuget/v/BlackFox.VsWhere.svg)](https://www.nuget.org/packages/BlackFox.VsWhere)
 
